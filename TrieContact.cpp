@@ -3,9 +3,8 @@
 *  Description: Console-based C++ contact book with auto-suggestions
 *               using two Tries for names and numbers.
 *
-*  Author: Tushar (@tusharb-25)
-*  GitHub: https://github.com/tusharb-25/TrieContact
-*  Date: March 2025
+*  Author: Gaurav (@gaurav6076)
+*  GitHub: https://github.com/gaurav6076/TrieContact
 *  Language: C++
 *************************************************************/
 
